@@ -12,8 +12,8 @@ A simple command-line expense tracker. Expenses are saved in a JSON file, and to
 ## Setup
 
 ```bash
-git clone https://github.com/yourname/spendly.git
-cd spendly
+git clone https://github.com/pappurivishnu1226-maker/spendly1.git
+cd spendly1
 python -m venv venv
 source venv/Scripts/activate    # Git Bash on Windows (Mac/Linux: source venv/bin/activate)
 pip install -r requirements.txt
