@@ -4,7 +4,7 @@ from .api import get_rate
 from .storage import load_expenses, save_expenses
 from .tracker import ExpenseTracker
 
-BASE_CURRENCY = "INR"   # change to your own currency code
+BASE_CURRENCY = "EUR"
 
 
 def build_parser() -> argparse.ArgumentParser:
