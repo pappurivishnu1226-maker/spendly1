@@ -52,3 +52,5 @@ spendly/
 ## Tech used
 
 Python, argparse, JSON, requests, Git/GitHub
+## Author
+Built as a fresher training project.
